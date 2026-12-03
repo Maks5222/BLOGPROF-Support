@@ -1,0 +1,41 @@
+{
+  "apps": [
+    {
+      "slug": "no-smoking",
+      "name": "No Smoking – Be Strong",
+      "status": "published",
+      "support": "no-smoking/support.html",
+      "privacy": "no-smoking/privacy.html"
+    },
+    {
+      "slug": "friendpulse",
+      "status": "reserved",
+      "support": "friendpulse/support.html",
+      "privacy": "friendpulse/privacy.html"
+    },
+    {
+      "slug": "ai-romantic",
+      "status": "reserved",
+      "support": "ai-romantic/support.html",
+      "privacy": "ai-romantic/privacy.html"
+    },
+    {
+      "slug": "ai-photo-editor",
+      "status": "reserved",
+      "support": "ai-photo-editor/support.html",
+      "privacy": "ai-photo-editor/privacy.html"
+    },
+    {
+      "slug": "blogprof",
+      "status": "reserved",
+      "support": "blogprof/support.html",
+      "privacy": "blogprof/privacy.html"
+    },
+    {
+      "slug": "ai-cartoon-studio",
+      "status": "reserved",
+      "support": "ai-cartoon-studio/support.html",
+      "privacy": "ai-cartoon-studio/privacy.html"
+    }
+  ]
+}
